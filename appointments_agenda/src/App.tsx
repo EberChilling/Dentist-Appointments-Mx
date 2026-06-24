@@ -49,58 +49,20 @@ function App() {
           <svg className="icon" role="presentation" aria-hidden="true">
             <use href="/icons.svg#social-icon"></use>
           </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
+          <h2>Politica de Privacidad</h2>
+          <p>
+            <ol>
+              <li>Responsable:Eber Omar Hernandez Torres, ubicado en medio virtual, protege tus datos.</li>
+              <li>Datos: Recabamos nombre, contacto y motivo de consulta nombre y numero de telefono mediante Inteligencia Artificial.</li>
+              <li>Finalidad: Agendar tu cita dental, enviarte recordatorios y canalizar tu caso.</li>
+              <li>IA y Terceros: El sistema automatizado procesa tus datos de forma segura; no se comparten ni se usan comercialmente.</li>
+              <li>Derechos ARCO: Escríbenos a eber.ht32@gmail.com para acceder, rectificar o cancelar tus datos.</li>
+
+            </ol>
+
+
+          </p>
+          
         </div>
       </section>
 
